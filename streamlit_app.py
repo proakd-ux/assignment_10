@@ -10,7 +10,7 @@ st.write("이 대시보드는 최근 1년 동안 SOXL의 일간 종가와 등락
 
 # [데이터]
 st.header("데이터")
-file_path = r"C:\Users\proak\OneDrive\바탕 화면\SOXL 과거 데이터.csv"
+file_path = "SOXL 과거 데이터.csv"
 df = pd.read_csv(file_path, encoding='utf-8')
 st.dataframe(df)
 
